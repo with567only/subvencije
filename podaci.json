@@ -1,14 +1,30 @@
 {
-  "poslednje_azuriranje": "09.12.2026. у 21:27",
+  "poslednje_azuriranje": "10.12.2026. у 23:16",
   "status_izvora": {
     "НСЗ": "ОК (нових: 0)",
     "Фонд за развој": "ОК (нових: 0)",
-    "Град Београд": "ОК (нових: 0)",
+    "Град Београд": "ОК (нових: 1)",
     "Министарство привреде": "ОК (нових: 0)",
     "Пореска управа": "ОК (нових: 0)",
     "Министарство финансија": "ОК (нових: 0)"
   },
   "konkursi": [
+    {
+      "naslov": "Oбавештење о расписивању огласа за давање у закуп и на коришћење пољопривредног земљишта у својини Републике Србије у граду Београду Секретаријат за пољопривреду 10.12.2026.",
+      "srz_subvencije": "градска субвенција за привреду",
+      "rokovi": "Објављено: 10.12.2026. (рок није наведен)",
+      "izvor": "Град Београд",
+      "izvor_pun": "Град Београд - Огласи и конкурси",
+      "link": "https://www.beograd.rs/cir/gradski-oglasi-i-konkursi/a116921/Obavestenje-o-raspisivanju-oglasa-za-davanje-u-zakup-i-na-koriscenje-poljoprivrednog-zemljista-u-svojini-Republike-Srbije-u-gradu-Beogradu.html",
+      "datum_pronalaska": "2026-12-10",
+      "detalji": "<strong>ДЕТАЉАН ВОДИЧ: Град Београд</strong><br>- <strong>1. Услов:</strong> Седиште привредног субјекта на територији београдских општина.<br>- <strong>2. Документација:</strong> Образац пријаве, извод из АПР-а, потврда Пореске управе.<br>- <strong>3. Попуњавање:</strong> Попунити сва обавезна поља, ускладити ПИБ и адресу са АПР-ом и пратити рокове.",
+      "obrasci": [
+        {
+          "naziv": "ODLUKA-o-raspisivanju-oglasa-za-davanje-u-zakup-i-na-koriscenje-poljoprivrednog-zemljista-u-svojini-Republike-Srbije-...",
+          "url": "https://static.beograd.rs/Binary/12103/ODLUKA-o-raspisivanju-oglasa-za-davanje-u-zakup-i-na-koriscenje-poljoprivrednog-zemljista-u-svojini-Republike-Srbije-u-gradu-Beogradu-i-OGLAS-spisak-poljoprivrednog-zemljista-.pdf"
+        }
+      ]
+    },
     {
       "naslov": "Јавни увид у Нацрт измена и допуна ПДР привредне зоне „Аутопут” у Новом Београду, Земуну и Сурчину, за блокове 32 и 33 Секретаријат за урбанизам и грађевинске послове 06.12.2026.",
       "srz_subvencije": "градска субвенција за привреду",
